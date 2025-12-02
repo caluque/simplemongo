@@ -1,0 +1,9 @@
+server:
+  servlet:
+    context-path: /api/v1
+
+spring:
+  application:
+    name: simplemongo
+  mongodb:
+    uri: mongodb://myuser:mypass@localhost:27017/mydb?authSource=admin&maxPoolSize=1&minPoolSize=0&serverSelectionTimeoutMS=10000

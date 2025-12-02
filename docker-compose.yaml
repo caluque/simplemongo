@@ -1,0 +1,9 @@
+services:
+  mongodb:
+    image: 'mongodb/mongodb-community-server:7.0-ubi8'
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: myuser
+      MONGO_INITDB_ROOT_PASSWORD: mypass
+      MONGO_INITDB_DATABASE: mydb
+    ports:
+      - "27017:27017"
